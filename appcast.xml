@@ -2,5 +2,12 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>3MB</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Sun, 29 Nov 2026 22:37:18 +0900</pubDate>
+            <sparkle:version>33</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <enclosure url="https://github.com/translator0222/3MB-release/releases/download/v0.1.0/3MB-0.1.0.zip" sparkle:edSignature="JPEiK2v7kP7R4J9oS4JijDEUg64gFCxuyYCajqZYhb2Mdadj38LNMZfwf8UX6uej829Gc5DHeyPFAfQLqi3CAg==" length="1690668" type="application/octet-stream"/>
+        </item>
     </channel>
 </rss>
