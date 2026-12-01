@@ -16,5 +16,12 @@
             <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
             <enclosure url="https://github.com/translator0222/3MB-release/releases/download/v0.1.1/3MB-0.1.1.zip" sparkle:edSignature="zFJdNHWoLR3XY6Bd+dwQt6RUT96fMQnzVu0620Lm/jOzuJybgVp098L4TsEe4jAZRRpXQXFMPOR+BmFJafvKCQ==" length="1734023" type="application/octet-stream"/>
         </item>
+        <item>
+            <title>0.1.2</title>
+            <pubDate>Tue, 01 Dec 2026 21:38:09 +0900</pubDate>
+            <sparkle:version>54</sparkle:version>
+            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+            <enclosure url="https://github.com/translator0222/3MB-release/releases/download/v0.1.2/3MB-0.1.2.zip" sparkle:edSignature="ZrzgC3yTaA0I7zh6YpDhH71hcU2Tqmkl/jlZdMV92SHxG+wJEZG8HEpQ4uoYKlKtYP25lF7iAj+ELHDxJwsLDw==" length="1015917" type="application/octet-stream"/>
+        </item>
     </channel>
 </rss>
